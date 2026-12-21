@@ -60,7 +60,7 @@ I'm a **Software Engineering graduate (BSSE, University of Karachi)** focused on
 | [**wwe-pageviews-aws-data-pipeline**](https://github.com/hanzalahasif/wwe-pageviews-aws-data-pipeline) | Serverless AWS data engineering pipeline analyzing WWE Wikipedia pageviews end-to-end. | `Python` `AWS Lambda` `Glue PySpark` `Apache Iceberg` `Athena` `Step Functions` |
 | [**indus-weave-hr-pipeline**](https://github.com/hanzalahasif/indus-weave-hr-pipeline) | Raw → staging → star-schema HR data warehouse with automated data quality checks and 10 SQL analyses investigating rising overtime costs. | `Python` `SQL` `Star Schema` `Data Quality` |
 | [**Walmart-Retail-Data-Pipeline**](https://github.com/hanzalahasif/Walmart-Retail-Data-Pipeline) | Retail data ingestion, transformation, and analysis workflow. | `Python` `Jupyter` `ETL` |
-| [**catalyst-ai-agent**](https://github.com/hanzalahasif/catalyst-ai-agent) | AI agent project built with TypeScript. | `TypeScript` |
+| [**catalyst-ai-agent**](https://github.com/hanzalahasif/catalyst-ai-agent) | Autonomous Content-to-Action AI agent (#AISeekho 2026) with FastAPI + Gemini 2.0 Flash backend and React Native Expo mobile app. | `Python` `FastAPI` `Gemini 2.0 Flash` `TypeScript` `React Native` |
 | [**cloud-data-engineering-smit**](https://github.com/hanzalahasif/cloud-data-engineering-smit) | Hands-on notebooks and practice labs from Cloud Data Engineering training. | `Python` `Jupyter` `Data Engineering` |
 | [**CloudDataEngineeringSQLQueries**](https://github.com/hanzalahasif/CloudDataEngineeringSQLQueries) | SQL queries and analytical exercises for cloud data engineering workflows. | `SQL` |
 
