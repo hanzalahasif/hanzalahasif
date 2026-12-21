@@ -20,36 +20,22 @@ Based in **Karachi, Pakistan** · Open to **Junior Data Engineer**, **ETL Develo
 I'm a **Software Engineering graduate (BSSE, University of Karachi)** focused on **Data Engineering, Cloud Technologies, and Analytics**. My software engineering background and **SQA certification** help me build pipelines with clean code, structured design, and a strong focus on **data quality and reliability**.
 
 - **Core Focus:** Serverless data pipelines, ETL/ELT workflows, dimensional modeling (star schema), and data quality checks
-- **Cloud & Data Stack:** AWS (Lambda, Glue PySpark, Apache Iceberg, Athena, Step Functions), Snowflake (Badges 1–5), Python, SQL
-- **Currently Expanding Into:** Databricks, Apache Airflow, dbt, and Kafka
-- **Also Experienced With:** Web technologies (`TypeScript`, `JavaScript`, `HTML/CSS`) and APIs
+- **Cloud & Data Stack:** AWS (Lambda, Glue, Athena, Step Functions), Snowflake (Badges 1–5), SQL Server, Python, SQL
+- **Currently Expanding Into:** Apache Airflow orchestration, cloud data architectures, and analytics engineering
+- **Background:** Software Engineering (`BSSE`) & SQA certification — clean code, testing, and reliable pipelines
 
 ---
 
 ## Tech Stack
 
-**Languages & Querying**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Data Engineering & Cloud**  
-![AWS](https://img.shields.io/badge/AWS-Lambda%20%7C%20Glue%20%7C%20Athena%20%7C%20Step%20Functions-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Apache Iceberg](https://img.shields.io/badge/Apache%20Iceberg-00A6D6?style=flat-square)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-
-**Tools & Practices**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Data Quality](https://img.shields.io/badge/Data%20Quality%20%26%20Testing-4CAF50?style=flat-square)
+| Category | Technologies |
+|---|---|
+| **Languages & Querying** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Cloud & Data Platforms** | ![AWS](https://img.shields.io/badge/AWS-Lambda%20%7C%20Glue%20%7C%20Athena-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
+| **Data Processing & Visualization** | ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white) |
+| **Orchestration** | ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![AWS Step Functions](https://img.shields.io/badge/AWS%20Step%20Functions-FF4F8B?style=flat-square&logo=awsstepfunctions&logoColor=white) |
+| **DevOps & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **Quality & APIs** | ![Data Quality](https://img.shields.io/badge/Data%20Quality%20%26%20Testing-4CAF50?style=flat-square&logo=checkmarx&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
 
 ---
 
