@@ -11,7 +11,7 @@ Building data pipelines, cloud-based data solutions, and analytics-ready data wa
 [![Email](https://img.shields.io/badge/Email-hanzalah026%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanzalah026@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-hanzalahasif-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanzalahasif)
 
-`🎓 BS Software Engineering (UOK)` · `☁️ AWS & Azure` · `❄️ Snowflake (Badges 1–5)` · `✅ SQA Certified`
+`🎓 BS Software Engineering` · `☁️ AWS` · `❄️ Snowflake` · `📊 Data Engineering`
 
 </div>
 
@@ -25,7 +25,7 @@ I have built end-to-end projects covering data ingestion, transformation, proces
 
 - 🎓 **Education:** BS Software Engineering, University of Karachi
 - 🏗️ **Core Strengths:** End-to-end ETL/ELT pipelines, star-schema data warehousing, and analytical SQL modeling
-- 🛡️ **Engineering Quality:** Software Engineering foundation combined with SQA practices for automated data validation and reliability
+- 🛡️ **Engineering Quality:** Clean, modular pipeline design with automated data validation and reliability checks
 
 ---
 
