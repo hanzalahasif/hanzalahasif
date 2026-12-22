@@ -25,7 +25,6 @@ I have built end-to-end projects covering data ingestion, transformation, proces
 
 - 🎓 **Education:** BS Software Engineering, University of Karachi
 - 🏗️ **Core Strengths:** End-to-end ETL/ELT pipelines, star-schema data warehousing, and analytical SQL modeling
-- 🛡️ **Engineering Quality:** Clean, modular pipeline design with automated data validation and reliability checks
 
 ---
 
